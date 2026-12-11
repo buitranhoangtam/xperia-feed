@@ -4,7 +4,7 @@
   "items": [
     {
       "id": "news_item_1",
-      "name": "Lội ngược dòng ngoạn mục, Porto có chiến thắng lịch sử trước Liverpool",
+      "name": "Giá vàng hôm nay 11-12: Vàng thế giới giảm mạnh nhất trong hơn một tháng, SJC vẫn 136,5 triệu đồng/lượng",
       "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
@@ -31,31 +31,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/loi-nguoc-dong-ngoan-muc-porto-co-chien-thang-lich-su-truoc-liverpool-100261210052649503.htm"
+            "href": "entrance://webview/https://tuoitre.vn/gia-vang-hom-nay-11-12-vang-the-gioi-giam-manh-nhat-trong-hon-mot-thang-sjc-van-1365-trieu-dong-luong-100261211071348135.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/loi-nguoc-dong-ngoan-muc-porto-co-chien-thang-lich-su-truoc-liverpool-100261210052649503.htm"
+            "data": "entrance://webview/https://tuoitre.vn/gia-vang-hom-nay-11-12-vang-the-gioi-giam-manh-nhat-trong-hon-mot-thang-sjc-van-1365-trieu-dong-luong-100261211071348135.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/loi-nguoc-dong-ngoan-muc-porto-co-chien-thang-lich-su-truoc-liverpool-100261210052649503.htm"
+            "href": "entrance://webview/https://tuoitre.vn/gia-vang-hom-nay-11-12-vang-the-gioi-giam-manh-nhat-trong-hon-mot-thang-sjc-van-1365-trieu-dong-luong-100261211071348135.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/loi-nguoc-dong-ngoan-muc-porto-co-chien-thang-lich-su-truoc-liverpool-100261210052649503.htm"
+            "data": "entrance://webview/https://tuoitre.vn/gia-vang-hom-nay-11-12-vang-the-gioi-giam-manh-nhat-trong-hon-mot-thang-sjc-van-1365-trieu-dong-luong-100261211071348135.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Lội ngược dòng ngoạn mục, Porto có chiến thắng lịch sử trước Liverpool",
-          "text": "Ghi 2 bàn trong 10 phút cuối trận, Porto đã lội ngược dòng đánh bại Liverpool 2-1 trên sân khách Anfield rạng sáng 10-12 ở loạt trận thứ sáu vòng bảng Champions League.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Giá vàng hôm nay 11-12: Vàng thế giới giảm mạnh nhất trong hơn một tháng, SJC vẫn 136,5 triệu đồng/lượng",
+          "text": "Giá vàng thế giới giảm hơn 185 USD/ounce từ đỉnh thiết lập sau cuộc họp Fed, về quanh 3.665 USD/ounce. Trong nước, vàng miếng SJC có giá bán 136,5 triệu đồng/lượng.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:23 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -66,8 +66,8 @@
     },
     {
       "id": "news_item_2",
-      "name": "Chủ tịch Microsoft: \"AI đang vượt khỏi tầm kiểm soát\"",
-      "label": "GenK • Công Nghệ & AI",
+      "name": "Ngày mai diễn ra Ngày hội sáng tạo nội dung số Việt Nam 2026",
+      "label": "VnExpress • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -93,31 +93,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://genk.vn/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn"
+            "href": "entrance://webview/https://vnexpress.net/ngay-mai-dien-ra-ngay-hoi-sang-tao-noi-dung-so-viet-nam-2026-5154109.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn"
+            "data": "entrance://webview/https://vnexpress.net/ngay-mai-dien-ra-ngay-hoi-sang-tao-noi-dung-so-viet-nam-2026-5154109.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://genk.vn/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn"
+            "href": "entrance://webview/https://vnexpress.net/ngay-mai-dien-ra-ngay-hoi-sang-tao-noi-dung-so-viet-nam-2026-5154109.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn"
+            "data": "entrance://webview/https://vnexpress.net/ngay-mai-dien-ra-ngay-hoi-sang-tao-noi-dung-so-viet-nam-2026-5154109.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Chủ tịch Microsoft: \"AI đang vượt khỏi tầm kiểm soát\"",
-          "text": "Chủ tịch Microsoft Brad Smith nói AI đang vượt khỏi tầm kiểm soát và kêu gọi Mỹ ra luật an toàn trong nửa đầu năm 2027, sau một tuần dồn dập về mã hóa và tấn công mạng.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Ngày mai diễn ra Ngày hội sáng tạo nội dung số Việt Nam 2026",
+          "text": "Sau gần ba tháng khởi động, Vietnam iContent 2026 sẽ khép lại với chuỗi sự kiện kéo dài từ sáng đến tối 11/12 tại nhà thi đấu Quân khu 7, TP HCM, mở cửa miễn phí.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 09:23 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -128,8 +128,8 @@
     },
     {
       "id": "news_item_3",
-      "name": "Bị can, bị cáo nào sẽ được giám sát điện tử thay tạm giam từ 2028",
-      "label": "VnExpress • Thời Sự",
+      "name": "Bắt chước con người - hướng phát triển robot sai lầm?",
+      "label": "VnExpress • Công Nghệ",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -155,31 +155,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/bi-can-bi-cao-nao-se-duoc-giam-sat-dien-tu-thay-tam-giam-tu-2028-5154096.html"
+            "href": "entrance://webview/https://vnexpress.net/bat-chuoc-con-nguoi-huong-phat-trien-robot-sai-lam-5154350.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/bi-can-bi-cao-nao-se-duoc-giam-sat-dien-tu-thay-tam-giam-tu-2028-5154096.html"
+            "data": "entrance://webview/https://vnexpress.net/bat-chuoc-con-nguoi-huong-phat-trien-robot-sai-lam-5154350.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/bi-can-bi-cao-nao-se-duoc-giam-sat-dien-tu-thay-tam-giam-tu-2028-5154096.html"
+            "href": "entrance://webview/https://vnexpress.net/bat-chuoc-con-nguoi-huong-phat-trien-robot-sai-lam-5154350.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/bi-can-bi-cao-nao-se-duoc-giam-sat-dien-tu-thay-tam-giam-tu-2028-5154096.html"
+            "data": "entrance://webview/https://vnexpress.net/bat-chuoc-con-nguoi-huong-phat-trien-robot-sai-lam-5154350.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Bị can, bị cáo nào sẽ được giám sát điện tử thay tạm giam từ 2028",
-          "text": "Bị can, bị cáo được áp dụng giám sát điện tử thay cho tạm giam phải cam kết không đi khỏi phạm vi giám sát, không bỏ trốn, không tiếp tục phạm tội và có mặt theo giấy triệu tập.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Bắt chước con người - hướng phát triển robot sai lầm?",
+          "text": "Nhiều chuyên gia cho rằng thiết kế robot hai chân, hai tay với bàn tay 5 ngón có thể gây ra nhiều rắc rối thay vì giúp tăng hiệu quả.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 09:23 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -190,8 +190,8 @@
     },
     {
       "id": "news_item_4",
-      "name": "Trải nghiệm hệ điều hành OriginOS 7: Mượt hơn, thêm trợ lý AI",
-      "label": "VnExpress • Công Nghệ",
+      "name": "Giá vàng, Iran, GTA VI: Những từ khóa gây sốt năm 2026",
+      "label": "Tuổi Trẻ • Nhịp Sống Số",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -217,31 +217,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/trai-nghiem-he-dieu-hanh-originos-7-muot-hon-them-tro-ly-ai-5154310.html"
+            "href": "entrance://webview/https://tuoitre.vn/gia-vang-iran-gta-vi-nhung-tu-khoa-gay-sot-nam-2026-100261210124118074.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/trai-nghiem-he-dieu-hanh-originos-7-muot-hon-them-tro-ly-ai-5154310.html"
+            "data": "entrance://webview/https://tuoitre.vn/gia-vang-iran-gta-vi-nhung-tu-khoa-gay-sot-nam-2026-100261210124118074.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/trai-nghiem-he-dieu-hanh-originos-7-muot-hon-them-tro-ly-ai-5154310.html"
+            "href": "entrance://webview/https://tuoitre.vn/gia-vang-iran-gta-vi-nhung-tu-khoa-gay-sot-nam-2026-100261210124118074.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/trai-nghiem-he-dieu-hanh-originos-7-muot-hon-them-tro-ly-ai-5154310.html"
+            "data": "entrance://webview/https://tuoitre.vn/gia-vang-iran-gta-vi-nhung-tu-khoa-gay-sot-nam-2026-100261210124118074.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Trải nghiệm hệ điều hành OriginOS 7: Mượt hơn, thêm trợ lý AI",
-          "text": "OriginOS 7 dựa trên nền tảng Android 17 của điện thoại Vivo có giao diện cá nhân hóa, tăng tốc mở ứng dụng, thêm tính năng, trợ lý AI cùng khả năng kết nối thiết bị Apple.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Giá vàng, Iran, GTA VI: Những từ khóa gây sốt năm 2026",
+          "text": "Google vừa công bố những xu hướng tìm kiếm nổi bật nhất toàn cầu năm 2026, hé lộ những tin tức, nhân vật, trò chơi và phim ảnh thu hút sự quan tâm toàn cầu.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 09:23 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -252,8 +252,8 @@
     },
     {
       "id": "news_item_5",
-      "name": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
-      "label": "Tuổi Trẻ • Nhịp Sống Số",
+      "name": "Nith Nguyễn giành á vương 3 Mister Friendship International 2026",
+      "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -272,6 +272,192 @@
           },
           {
             "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_5.png"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "type": "get",
+          "link": {
+            "href": "entrance://webview/https://tuoitre.vn/nith-nguyen-gianh-a-vuong-3-mister-friendship-international-2026-100261211070357061.htm"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://tuoitre.vn/nith-nguyen-gianh-a-vuong-3-mister-friendship-international-2026-100261211070357061.htm"
+          }
+        },
+        {
+          "type": "open",
+          "link": {
+            "href": "entrance://webview/https://tuoitre.vn/nith-nguyen-gianh-a-vuong-3-mister-friendship-international-2026-100261211070357061.htm"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://tuoitre.vn/nith-nguyen-gianh-a-vuong-3-mister-friendship-international-2026-100261211070357061.htm"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "type": "text",
+          "name": "Nith Nguyễn giành á vương 3 Mister Friendship International 2026",
+          "text": "Đại diện Việt Nam Nith Nguyễn được xướng tên ở danh hiệu á vương 3 Mister Friendship International 2026. Ngôi vị nam vương thuộc về Serkan Mumtaz Mimar, đại diện Bắc Cyprus.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:23 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+        }
+      ],
+      "type": {
+        "service": "market_vn",
+        "id": "vnexpress",
+        "name": "Tin Tức"
+      }
+    },
+    {
+      "id": "news_item_6",
+      "name": "'Váy báo thù' của Công nương Diana đạt 7,2 triệu USD",
+      "label": "VnExpress • Thời Sự",
+      "price": "Bản Tin Mới",
+      "promotional_image": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_6.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_6.png"
+          }
+        ]
+      },
+      "icon": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_6.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_6.png"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "type": "get",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/vay-bao-thu-cua-cong-nuong-diana-dat-7-2-trieu-usd-5154480.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/vay-bao-thu-cua-cong-nuong-diana-dat-7-2-trieu-usd-5154480.html"
+          }
+        },
+        {
+          "type": "open",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/vay-bao-thu-cua-cong-nuong-diana-dat-7-2-trieu-usd-5154480.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/vay-bao-thu-cua-cong-nuong-diana-dat-7-2-trieu-usd-5154480.html"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "type": "text",
+          "name": "'Váy báo thù' của Công nương Diana đạt 7,2 triệu USD",
+          "text": "Bộ đầm Công nương Diana mặc vào đêm Thái tử Charles thừa nhận ngoại tình trở thành một trong những trang phục được đấu giá cao nhất, với 7,2 triệu USD.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 09:23 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+        }
+      ],
+      "type": {
+        "service": "market_vn",
+        "id": "vnexpress",
+        "name": "Tin Tức"
+      }
+    },
+    {
+      "id": "news_item_7",
+      "name": "Startup từ chối mức định giá 10 tỷ USD để phát triển AI an toàn",
+      "label": "VnExpress • Công Nghệ",
+      "price": "Bản Tin Mới",
+      "promotional_image": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_7.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_7.png"
+          }
+        ]
+      },
+      "icon": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_7.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_7.png"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "type": "get",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html"
+          }
+        },
+        {
+          "type": "open",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "type": "text",
+          "name": "Startup từ chối mức định giá 10 tỷ USD để phát triển AI an toàn",
+          "text": "Công ty Magic (Mỹ) sa thải 1/3 nhân viên và từ chối khoản đầu tư giúp đạt mức định giá 10 tỷ USD để chuyển hướng phát triển AI an toàn.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 09:23 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+        }
+      ],
+      "type": {
+        "service": "market_vn",
+        "id": "vnexpress",
+        "name": "Tin Tức"
+      }
+    },
+    {
+      "id": "news_item_8",
+      "name": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
+      "label": "Tuổi Trẻ • Nhịp Sống Số",
+      "price": "Bản Tin Mới",
+      "promotional_image": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_8.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_8.png"
+          }
+        ]
+      },
+      "icon": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_8.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_8.png"
           }
         ]
       },
@@ -303,193 +489,7 @@
         {
           "type": "text",
           "name": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
-          "text": "Ngày 8-12, Công ty TNHH MTV Viễn thông Quốc tế FPT (FPT Telecom International) - đại lý ủy quyền của Starlink (Starlink Authorized Reseller) tổ chức sự kiện giới thiệu giải pháp Internet vệ tinh Starlink dành cho doanh nghiệp Việt Nam.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_6",
-      "name": "Mbappe phá kỷ lục Champions League của Messi, Real Madrid giữ mạch toàn thắng",
-      "label": "Tuổi Trẻ • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_6.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_6.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_6.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_6.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/mbappe-pha-ky-luc-champions-league-cua-messi-real-madrid-giu-mach-toan-thang-100261210045402635.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/mbappe-pha-ky-luc-champions-league-cua-messi-real-madrid-giu-mach-toan-thang-100261210045402635.htm"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/mbappe-pha-ky-luc-champions-league-cua-messi-real-madrid-giu-mach-toan-thang-100261210045402635.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/mbappe-pha-ky-luc-champions-league-cua-messi-real-madrid-giu-mach-toan-thang-100261210045402635.htm"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Mbappe phá kỷ lục Champions League của Messi, Real Madrid giữ mạch toàn thắng",
-          "text": "Mbappe đã phá kỷ lục ghi bàn của Messi khi lập cú đúp giúp Real Madrid đè bẹp Arsenal 4-2 trên sân khách Emirates rạng sáng 10-12 ở loạt trận thứ 6 vòng bảng Champions League...\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_7",
-      "name": "3 món đồ công nghệ hay phết ra mắt năm 2026 mà nhiều người chưa biết",
-      "label": "GenK • Công Nghệ & AI",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_7.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_7.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_7.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_7.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/3-mon-do-cong-nghe-hay-phet-ra-mat-nam-2026-ma-nhieu-nguoi-chua-biet-165261208163854701.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/3-mon-do-cong-nghe-hay-phet-ra-mat-nam-2026-ma-nhieu-nguoi-chua-biet-165261208163854701.chn"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/3-mon-do-cong-nghe-hay-phet-ra-mat-nam-2026-ma-nhieu-nguoi-chua-biet-165261208163854701.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/3-mon-do-cong-nghe-hay-phet-ra-mat-nam-2026-ma-nhieu-nguoi-chua-biet-165261208163854701.chn"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "3 món đồ công nghệ hay phết ra mắt năm 2026 mà nhiều người chưa biết",
-          "text": "Cuối năm nhìn lại ba sản phẩm khá thú vị mà không phải ai cũng để ý: trạm sạc 300W có màn hình, hub USB-C biết hiển thị trạng thái kết nối và chiếc tai nghe Marshall trở lại với thiết kế có dây.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_8",
-      "name": "Muôn kiểu thỏa thuận tiền hôn nhân của giới trẻ Trung Quốc",
-      "label": "VnExpress • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_8.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_8.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_8.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_8.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/muon-kieu-thoa-thuan-tien-hon-nhan-cua-gioi-tre-trung-quoc-5154075.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/muon-kieu-thoa-thuan-tien-hon-nhan-cua-gioi-tre-trung-quoc-5154075.html"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/muon-kieu-thoa-thuan-tien-hon-nhan-cua-gioi-tre-trung-quoc-5154075.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/muon-kieu-thoa-thuan-tien-hon-nhan-cua-gioi-tre-trung-quoc-5154075.html"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Muôn kiểu thỏa thuận tiền hôn nhân của giới trẻ Trung Quốc",
-          "text": "Thay vì ngại nhắc chuyện tiền bạc, nhiều người trẻ đưa cả lịch đón Tết, quyền nuôi thú cưng và \"phí giường trống\" vào thỏa thuận tiền hôn nhân.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "text": "Ngày 8-12, Công ty TNHH MTV Viễn thông Quốc tế FPT (FPT Telecom International) - đại lý ủy quyền của Starlink (Starlink Authorized Reseller) tổ chức sự kiện giới thiệu giải pháp Internet vệ tinh Starlink dành cho doanh nghiệp Việt Nam.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -500,8 +500,8 @@
     },
     {
       "id": "news_item_9",
-      "name": "Những bước tiến của công nghệ 'cải lão hoàn đồng'",
-      "label": "VnExpress • Công Nghệ",
+      "name": "Hãy thử một lần ngồi xuống quán phở Việt Nam",
+      "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -527,31 +527,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/nhung-buoc-tien-cua-cong-nghe-cai-lao-hoan-dong-5153408.html"
+            "href": "entrance://webview/https://tuoitre.vn/hay-thu-mot-lan-ngoi-xuong-quan-pho-viet-nam-100261210184714758.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/nhung-buoc-tien-cua-cong-nghe-cai-lao-hoan-dong-5153408.html"
+            "data": "entrance://webview/https://tuoitre.vn/hay-thu-mot-lan-ngoi-xuong-quan-pho-viet-nam-100261210184714758.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/nhung-buoc-tien-cua-cong-nghe-cai-lao-hoan-dong-5153408.html"
+            "href": "entrance://webview/https://tuoitre.vn/hay-thu-mot-lan-ngoi-xuong-quan-pho-viet-nam-100261210184714758.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/nhung-buoc-tien-cua-cong-nghe-cai-lao-hoan-dong-5153408.html"
+            "data": "entrance://webview/https://tuoitre.vn/hay-thu-mot-lan-ngoi-xuong-quan-pho-viet-nam-100261210184714758.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Những bước tiến của công nghệ 'cải lão hoàn đồng'",
-          "text": "Năm 2026 giới nghiên cứu đã trẻ hóa thành công tế bào trong phòng thí nghiệm, chuyển đổi tế bào máu thành tế bào gốc thần kinh và bắt đầu thử liệu pháp gene ở người.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Hãy thử một lần ngồi xuống quán phở Việt Nam",
+          "text": "Sau nhiều năm sống ở Việt Nam, tình cảm Kyo York dành cho phở ngày càng sâu đậm. Anh có dịp thưởng thức món ăn này ở nhiều địa phương và nhận ra mỗi vùng miền đều có cách chế biến, thưởng thức riêng.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -562,8 +562,8 @@
     },
     {
       "id": "news_item_10",
-      "name": "'Ông lớn' pin LG bị tấn công mạng, nhà máy phải dừng hoạt động",
-      "label": "Tuổi Trẻ • Nhịp Sống Số",
+      "name": "Theo truyền thuyết, mẹ của các vua Hùng là ai?",
+      "label": "VnExpress • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -582,6 +582,130 @@
           },
           {
             "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_10.png"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "type": "get",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/theo-truyen-thuyet-me-cua-cac-vua-hung-la-ai-5154484.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/theo-truyen-thuyet-me-cua-cac-vua-hung-la-ai-5154484.html"
+          }
+        },
+        {
+          "type": "open",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/theo-truyen-thuyet-me-cua-cac-vua-hung-la-ai-5154484.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/theo-truyen-thuyet-me-cua-cac-vua-hung-la-ai-5154484.html"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "type": "text",
+          "name": "Theo truyền thuyết, mẹ của các vua Hùng là ai?",
+          "text": "Truyền thuyết Con Rồng cháu Tiên kể về người mẹ sinh ra bọc trăm trứng, trở thành biểu tượng thiêng liêng trong nguồn cội dân tộc Việt Nam.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+        }
+      ],
+      "type": {
+        "service": "market_vn",
+        "id": "vnexpress",
+        "name": "Tin Tức"
+      }
+    },
+    {
+      "id": "news_item_11",
+      "name": "Startup Mỹ muốn 'biến đêm thành ngày' nhận bão chỉ trích",
+      "label": "VnExpress • Công Nghệ",
+      "price": "Bản Tin Mới",
+      "promotional_image": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_11.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_11.png"
+          }
+        ]
+      },
+      "icon": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_11.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_11.png"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "type": "get",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/startup-my-muon-bien-dem-thanh-ngay-nhan-bao-chi-trich-5153866.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/startup-my-muon-bien-dem-thanh-ngay-nhan-bao-chi-trich-5153866.html"
+          }
+        },
+        {
+          "type": "open",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/startup-my-muon-bien-dem-thanh-ngay-nhan-bao-chi-trich-5153866.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/startup-my-muon-bien-dem-thanh-ngay-nhan-bao-chi-trich-5153866.html"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "type": "text",
+          "name": "Startup Mỹ muốn 'biến đêm thành ngày' nhận bão chỉ trích",
+          "text": "Kế hoạch sử dụng gương không gian để chiếu sáng Trái Đất vào ban đêm của công ty Reflect Orbital hứng làn sóng phản đối mạnh mẽ từ giới chuyên gia.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+        }
+      ],
+      "type": {
+        "service": "market_vn",
+        "id": "vnexpress",
+        "name": "Tin Tức"
+      }
+    },
+    {
+      "id": "news_item_12",
+      "name": "'Ông lớn' pin LG bị tấn công mạng, nhà máy phải dừng hoạt động",
+      "label": "Tuổi Trẻ • Nhịp Sống Số",
+      "price": "Bản Tin Mới",
+      "promotional_image": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_12.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_12.png"
+          }
+        ]
+      },
+      "icon": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_12.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_12.png"
           }
         ]
       },
@@ -613,131 +737,7 @@
         {
           "type": "text",
           "name": "'Ông lớn' pin LG bị tấn công mạng, nhà máy phải dừng hoạt động",
-          "text": "LG Energy Solution (Hàn Quốc) xác nhận hệ thống mạng bị tấn công, buộc doanh nghiệp phải tạm dừng hoạt động tại các nhà máy và kích hoạt quy trình ứng phó khẩn cấp.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_11",
-      "name": "Vượt nhiều ứng viên, Lê Quang Liêm được Liên đoàn Cờ vua thế giới bổ nhiệm vị trí quan trọng",
-      "label": "Tuổi Trẻ • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_11.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_11.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_11.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_11.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/vuot-nhieu-ung-vien-le-quang-liem-duoc-lien-doan-co-vua-the-gioi-bo-nhiem-vi-tri-quan-trong-100261209220709401.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/vuot-nhieu-ung-vien-le-quang-liem-duoc-lien-doan-co-vua-the-gioi-bo-nhiem-vi-tri-quan-trong-100261209220709401.htm"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/vuot-nhieu-ung-vien-le-quang-liem-duoc-lien-doan-co-vua-the-gioi-bo-nhiem-vi-tri-quan-trong-100261209220709401.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/vuot-nhieu-ung-vien-le-quang-liem-duoc-lien-doan-co-vua-the-gioi-bo-nhiem-vi-tri-quan-trong-100261209220709401.htm"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Vượt nhiều ứng viên, Lê Quang Liêm được Liên đoàn Cờ vua thế giới bổ nhiệm vị trí quan trọng",
-          "text": "Không chỉ khẳng định đẳng cấp trên bàn cờ, đại kiện tướng Lê Quang Liêm tiếp tục ghi dấu ấn trong sự nghiệp huấn luyện khi được Liên đoàn Cờ vua thế giới (FIDE) bổ nhiệm làm thành viên Ủy ban Huấn luyện.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_12",
-      "name": "Trên tay Mophie 45W Dynamic: Củ sạc “nhỏ mà có võ” cho cả điện thoại lẫn laptop",
-      "label": "GenK • Công Nghệ & AI",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_12.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_12.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_12.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_12.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/tren-tay-mophie-45w-dynamic-cu-sac-nho-ma-co-vo-cho-ca-dien-thoai-lan-laptop-165261209200100724.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/tren-tay-mophie-45w-dynamic-cu-sac-nho-ma-co-vo-cho-ca-dien-thoai-lan-laptop-165261209200100724.chn"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/tren-tay-mophie-45w-dynamic-cu-sac-nho-ma-co-vo-cho-ca-dien-thoai-lan-laptop-165261209200100724.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/tren-tay-mophie-45w-dynamic-cu-sac-nho-ma-co-vo-cho-ca-dien-thoai-lan-laptop-165261209200100724.chn"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Trên tay Mophie 45W Dynamic: Củ sạc “nhỏ mà có võ” cho cả điện thoại lẫn laptop",
-          "text": "Mophie 45W Dynamic Charger With 60W Max kết hợp thiết kế GaN nhỏ gọn, chân cắm gập và công suất tối đa 60W, phù hợp với nhu cầu dùng chung một củ sạc cho nhiều thiết bị.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "text": "LG Energy Solution (Hàn Quốc) xác nhận hệ thống mạng bị tấn công, buộc doanh nghiệp phải tạm dừng hoạt động tại các nhà máy và kích hoạt quy trình ứng phó khẩn cấp.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -748,8 +748,8 @@
     },
     {
       "id": "news_item_13",
-      "name": "Tìm một khoảng nắng hiền cùng vun đắp mái ấm bình yên",
-      "label": "VnExpress • Thời Sự",
+      "name": "Đạo diễn Đỗ Thanh Hải công bố loạt kế hoạch mới sau khi về Sun Group",
+      "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -775,31 +775,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/tim-mot-khoang-nang-hien-cung-vun-dap-mai-am-binh-yen-5154048.html"
+            "href": "entrance://webview/https://tuoitre.vn/dao-dien-do-thanh-hai-cong-bo-loat-ke-hoach-moi-sau-khi-ve-sun-group-100261211055132421.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/tim-mot-khoang-nang-hien-cung-vun-dap-mai-am-binh-yen-5154048.html"
+            "data": "entrance://webview/https://tuoitre.vn/dao-dien-do-thanh-hai-cong-bo-loat-ke-hoach-moi-sau-khi-ve-sun-group-100261211055132421.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/tim-mot-khoang-nang-hien-cung-vun-dap-mai-am-binh-yen-5154048.html"
+            "href": "entrance://webview/https://tuoitre.vn/dao-dien-do-thanh-hai-cong-bo-loat-ke-hoach-moi-sau-khi-ve-sun-group-100261211055132421.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/tim-mot-khoang-nang-hien-cung-vun-dap-mai-am-binh-yen-5154048.html"
+            "data": "entrance://webview/https://tuoitre.vn/dao-dien-do-thanh-hai-cong-bo-loat-ke-hoach-moi-sau-khi-ve-sun-group-100261211055132421.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Tìm một khoảng nắng hiền cùng vun đắp mái ấm bình yên",
-          "text": "Em hy vọng có duyên gặp được một người đàn ông hiền lành, sống có đạo đức và mang lại cảm giác ấm áp như nắng sớm.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Đạo diễn Đỗ Thanh Hải công bố loạt kế hoạch mới sau khi về Sun Group",
+          "text": "'Điều chúng tôi hướng tới không phải mang về những sản phẩm có sẵn, mà là cùng thế giới kể câu chuyện của người Việt bằng ngôn ngữ nghệ thuật'.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -810,8 +810,8 @@
     },
     {
       "id": "news_item_14",
-      "name": "iPhone chiếm một nửa doanh thu smartphone toàn cầu",
-      "label": "VnExpress • Công Nghệ",
+      "name": "Những cây trường sinh của thể thao Việt Nam",
+      "label": "VnExpress • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -837,31 +837,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/iphone-chiem-mot-nua-doanh-thu-smartphone-toan-cau-5154261.html"
+            "href": "entrance://webview/https://vnexpress.net/nhung-cay-truong-sinh-cua-the-thao-viet-nam-5153811.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/iphone-chiem-mot-nua-doanh-thu-smartphone-toan-cau-5154261.html"
+            "data": "entrance://webview/https://vnexpress.net/nhung-cay-truong-sinh-cua-the-thao-viet-nam-5153811.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/iphone-chiem-mot-nua-doanh-thu-smartphone-toan-cau-5154261.html"
+            "href": "entrance://webview/https://vnexpress.net/nhung-cay-truong-sinh-cua-the-thao-viet-nam-5153811.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/iphone-chiem-mot-nua-doanh-thu-smartphone-toan-cau-5154261.html"
+            "data": "entrance://webview/https://vnexpress.net/nhung-cay-truong-sinh-cua-the-thao-viet-nam-5153811.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "iPhone chiếm một nửa doanh thu smartphone toàn cầu",
-          "text": "Doanh thu iPhone trong quý III/2026 tăng 17% so với cùng kỳ năm trước và chiếm 50% tổng doanh thu điện thoại thông minh toàn cầu, theo Counterpoint.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Những cây trường sinh của thể thao Việt Nam",
+          "text": "Thời gian có thể lấy đi tuổi tác nhưng không thể ngăn cản Phạm Văn Mách, Hoàng Xuân Vinh, Trần Quyết Chiến hay Lê Văn Công... ra sàn đấu và giành vinh quang cho thể thao Việt Nam.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -872,8 +872,8 @@
     },
     {
       "id": "news_item_15",
-      "name": "Chính phủ Mỹ ra tay kiểm soát các ông lớn AI",
-      "label": "Tuổi Trẻ • Nhịp Sống Số",
+      "name": "Synology DS925neo+ - máy chủ nhỏ gọn cho gia đình",
+      "label": "VnExpress • Công Nghệ",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -892,6 +892,68 @@
           },
           {
             "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_15.png"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "type": "get",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/synology-ds925neo-may-chu-nho-gon-cho-gia-dinh-5154811.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/synology-ds925neo-may-chu-nho-gon-cho-gia-dinh-5154811.html"
+          }
+        },
+        {
+          "type": "open",
+          "link": {
+            "href": "entrance://webview/https://vnexpress.net/synology-ds925neo-may-chu-nho-gon-cho-gia-dinh-5154811.html"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://vnexpress.net/synology-ds925neo-may-chu-nho-gon-cho-gia-dinh-5154811.html"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "type": "text",
+          "name": "Synology DS925neo+ - máy chủ nhỏ gọn cho gia đình",
+          "text": "Synology DS925neo+ nhỏ gọn, trang bị nhiều tính năng lưu trữ và bảo mật dữ liệu, hệ điều hành DSM dễ sử dụng nhưng cấu hình không quá mới.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+        }
+      ],
+      "type": {
+        "service": "market_vn",
+        "id": "vnexpress",
+        "name": "Tin Tức"
+      }
+    },
+    {
+      "id": "news_item_16",
+      "name": "Chính phủ Mỹ ra tay kiểm soát các ông lớn AI",
+      "label": "Tuổi Trẻ • Nhịp Sống Số",
+      "price": "Bản Tin Mới",
+      "promotional_image": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_16.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_16.png"
+          }
+        ]
+      },
+      "icon": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_16.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_16.png"
           }
         ]
       },
@@ -923,69 +985,7 @@
         {
           "type": "text",
           "name": "Chính phủ Mỹ ra tay kiểm soát các ông lớn AI",
-          "text": "CEO OpenAI Sam Altman tiết lộ Mỹ muốn giám sát nghiên cứu mật mã của các hãng AI.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_16",
-      "name": "Lịch trực tiếp bán kết U17 World Cup: Tây Ban Nha đấu Senegal, Pháp chạm trán Ý",
-      "label": "Tuổi Trẻ • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_16.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_16.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_16.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_16.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-ban-ket-u17-world-cup-tay-ban-nha-dau-senegal-phap-cham-tran-y-100261209154326571.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-ban-ket-u17-world-cup-tay-ban-nha-dau-senegal-phap-cham-tran-y-100261209154326571.htm"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-ban-ket-u17-world-cup-tay-ban-nha-dau-senegal-phap-cham-tran-y-100261209154326571.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-ban-ket-u17-world-cup-tay-ban-nha-dau-senegal-phap-cham-tran-y-100261209154326571.htm"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Lịch trực tiếp bán kết U17 World Cup: Tây Ban Nha đấu Senegal, Pháp chạm trán Ý",
-          "text": "Tối 10-12, hai trận bán kết U17 World Cup 2026 diễn ra tại Qatar. Tây Ban Nha gặp Senegal lúc 20h30, còn Pháp chạm trán Ý lúc 23h (giờ Việt Nam).\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "text": "CEO OpenAI Sam Altman tiết lộ Mỹ muốn giám sát nghiên cứu mật mã của các hãng AI.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -996,8 +996,8 @@
     },
     {
       "id": "news_item_17",
-      "name": "Đây sẽ là điện thoại màn hình rộng giá rẻ mà ai cũng mua được",
-      "label": "GenK • Công Nghệ & AI",
+      "name": "Đọc nhanh 11-12: Chứng khoán Mỹ giảm mạnh, một công ty than tính trả cổ tức 254%",
+      "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1023,31 +1023,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://genk.vn/day-se-la-dien-thoai-man-hinh-rong-gia-re-ma-ai-cung-mua-duoc-165261209165747915.chn"
+            "href": "entrance://webview/https://tuoitre.vn/doc-nhanh-11-12-chung-khoan-my-giam-manh-mot-cong-ty-than-tinh-tra-co-tuc-254-100261211064046924.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/day-se-la-dien-thoai-man-hinh-rong-gia-re-ma-ai-cung-mua-duoc-165261209165747915.chn"
+            "data": "entrance://webview/https://tuoitre.vn/doc-nhanh-11-12-chung-khoan-my-giam-manh-mot-cong-ty-than-tinh-tra-co-tuc-254-100261211064046924.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://genk.vn/day-se-la-dien-thoai-man-hinh-rong-gia-re-ma-ai-cung-mua-duoc-165261209165747915.chn"
+            "href": "entrance://webview/https://tuoitre.vn/doc-nhanh-11-12-chung-khoan-my-giam-manh-mot-cong-ty-than-tinh-tra-co-tuc-254-100261211064046924.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/day-se-la-dien-thoai-man-hinh-rong-gia-re-ma-ai-cung-mua-duoc-165261209165747915.chn"
+            "data": "entrance://webview/https://tuoitre.vn/doc-nhanh-11-12-chung-khoan-my-giam-manh-mot-cong-ty-than-tinh-tra-co-tuc-254-100261211064046924.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Đây sẽ là điện thoại màn hình rộng giá rẻ mà ai cũng mua được",
-          "text": "Doogee giới thiệu điện thoại Wide Mini với màn hình 5,26 inch tỷ lệ 15:10, pin 6150mAh, chạy Android 17, giá dự kiến sẽ rẻ.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Đọc nhanh 11-12: Chứng khoán Mỹ giảm mạnh, một công ty than tính trả cổ tức 254%",
+          "text": "Chỉ số Dow Jones và Nasdaq mất hơn 3% trong phiên 10-12. Trong nước, các thông tin cập nhật về Hoa Sen Group, Nhựa An Phát, Coalimex...\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1058,7 +1058,7 @@
     },
     {
       "id": "news_item_18",
-      "name": "Hải Phòng cấm chăn nuôi ở 51 xã, phường",
+      "name": "Bí ấn vụ nổ Tunguska mạnh gấp 185 lần bom Hiroshima",
       "label": "VnExpress • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
@@ -1085,31 +1085,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/hai-phong-cam-chan-nuoi-o-51-xa-phuong-5154070.html"
+            "href": "entrance://webview/https://vnexpress.net/bi-an-vu-no-tunguska-manh-gap-185-lan-bom-hiroshima-5154563.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/hai-phong-cam-chan-nuoi-o-51-xa-phuong-5154070.html"
+            "data": "entrance://webview/https://vnexpress.net/bi-an-vu-no-tunguska-manh-gap-185-lan-bom-hiroshima-5154563.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/hai-phong-cam-chan-nuoi-o-51-xa-phuong-5154070.html"
+            "href": "entrance://webview/https://vnexpress.net/bi-an-vu-no-tunguska-manh-gap-185-lan-bom-hiroshima-5154563.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/hai-phong-cam-chan-nuoi-o-51-xa-phuong-5154070.html"
+            "data": "entrance://webview/https://vnexpress.net/bi-an-vu-no-tunguska-manh-gap-185-lan-bom-hiroshima-5154563.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Hải Phòng cấm chăn nuôi ở 51 xã, phường",
-          "text": "Từ năm 2027, UBND TP Hải Phòng cấm chăn nuôi tại 51/114 xã, phường, đặc khu nhằm giảm ô nhiễm khu dân cư, hộ di dời hoặc chuyển nghề được hỗ trợ.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 06:55 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Bí ấn vụ nổ Tunguska mạnh gấp 185 lần bom Hiroshima",
+          "text": "Năm 1908, vụ nổ ở Siberia san phẳng rừng rộng gấp 3 Singapore và được nhiều nhà khoa học nghiêng về giả thuyết tiểu hành tinh cỡ tòa nhà 12 tầng nổ trên không, nhưng đến nay vẫn chưa tìm thấy mảnh vỡ nào.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1120,7 +1120,7 @@
     },
     {
       "id": "news_item_19",
-      "name": "Claude vượt ChatGPT trong bảng xu hướng tìm kiếm tại Việt Nam",
+      "name": "Cách thiết bị gia dụng AI của Samsung hỗ trợ chăm sóc nhà cửa",
       "label": "VnExpress • Công Nghệ",
       "price": "Bản Tin Mới",
       "promotional_image": {
@@ -1147,31 +1147,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html"
+            "href": "entrance://webview/https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html"
+            "data": "entrance://webview/https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html"
+            "href": "entrance://webview/https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html"
+            "data": "entrance://webview/https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Claude vượt ChatGPT trong bảng xu hướng tìm kiếm tại Việt Nam",
-          "text": "Claude đứng thứ tư, cao hơn ChatGPT trong danh sách xu hướng tìm kiếm Google tại Việt Nam năm 2026.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Cách thiết bị gia dụng AI của Samsung hỗ trợ chăm sóc nhà cửa",
+          "text": "Từ điều chỉnh nhiệt độ phòng theo trạng thái giấc ngủ đến nhận diện thực phẩm và tối ưu chu trình giặt, AI tự động hóa một số thao tác trong sinh hoạt hằng ngày.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1233,7 +1233,7 @@
         {
           "type": "text",
           "name": "Meta xóa hơn 1,5 triệu tài khoản Facebook, Instagram của trẻ dưới 16 tuổi ở Úc",
-          "text": "Sau một năm Úc cấm trẻ dưới 16 tuổi dùng mạng xã hội, Meta cho biết đã xóa hơn 1,5 triệu tài khoản Facebook và Instagram.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "text": "Sau một năm Úc cấm trẻ dưới 16 tuổi dùng mạng xã hội, Meta cho biết đã xóa hơn 1,5 triệu tài khoản Facebook và Instagram.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1244,7 +1244,7 @@
     },
     {
       "id": "news_item_21",
-      "name": "Lịch trực tiếp Shopee Cup 2026-2027: CLB Công An Hà Nội gặp đội bóng Campuchia",
+      "name": "Nên đánh răng trước hay sau khi ăn sáng?",
       "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
@@ -1271,31 +1271,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-shopee-cup-2026-2027-clb-cong-an-ha-noi-gap-doi-bong-campuchia-100261209114718997.htm"
+            "href": "entrance://webview/https://tuoitre.vn/nen-danh-rang-truoc-hay-sau-khi-an-sang-10026121022421651.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-shopee-cup-2026-2027-clb-cong-an-ha-noi-gap-doi-bong-campuchia-100261209114718997.htm"
+            "data": "entrance://webview/https://tuoitre.vn/nen-danh-rang-truoc-hay-sau-khi-an-sang-10026121022421651.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-shopee-cup-2026-2027-clb-cong-an-ha-noi-gap-doi-bong-campuchia-100261209114718997.htm"
+            "href": "entrance://webview/https://tuoitre.vn/nen-danh-rang-truoc-hay-sau-khi-an-sang-10026121022421651.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-shopee-cup-2026-2027-clb-cong-an-ha-noi-gap-doi-bong-campuchia-100261209114718997.htm"
+            "data": "entrance://webview/https://tuoitre.vn/nen-danh-rang-truoc-hay-sau-khi-an-sang-10026121022421651.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Lịch trực tiếp Shopee Cup 2026-2027: CLB Công An Hà Nội gặp đội bóng Campuchia",
-          "text": "Lúc 19h30 ngày 10-12, CLB Công An Hà Nội sẽ tiếp đại diện Campuchia Preah Khan Reach Svay Rieng trên sân Hàng Đẫy ở lượt trận thứ ba bảng B Shopee Cup 2026-2027.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Nên đánh răng trước hay sau khi ăn sáng?",
+          "text": "Trên phim ảnh, bạn thường thấy người phương Tây ăn sáng ngay sau khi thức dậy rồi mới đánh răng. Việt Nam ngược lại, đánh răng rửa mặt rồi mới ăn sáng. Vì vậy không ít người băn khoăn: Có phải cách của \"Tây\" mới là đúng?\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1306,8 +1306,8 @@
     },
     {
       "id": "news_item_22",
-      "name": "Sắp sang 2027 rồi mới thấm: 5 món đồ trong nhà không cần mua đắt, cứ giá bình dân mà chốt đơn, tiền dư để làm việc khác",
-      "label": "GenK • Công Nghệ & AI",
+      "name": "Vợ muốn tôi nghỉ chơi với người bạn thân ly hôn, ngoại tình",
+      "label": "VnExpress • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1333,31 +1333,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://genk.vn/sap-sang-2027-roi-moi-tham-5-mon-do-trong-nha-khong-can-mua-dat-cu-gia-binh-dan-ma-chot-don-tien-du-de-lam-viec-khac-165261209142725047.chn"
+            "href": "entrance://webview/https://vnexpress.net/vo-muon-toi-nghi-choi-voi-nguoi-ban-than-ly-hon-ngoai-tinh-5154525.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/sap-sang-2027-roi-moi-tham-5-mon-do-trong-nha-khong-can-mua-dat-cu-gia-binh-dan-ma-chot-don-tien-du-de-lam-viec-khac-165261209142725047.chn"
+            "data": "entrance://webview/https://vnexpress.net/vo-muon-toi-nghi-choi-voi-nguoi-ban-than-ly-hon-ngoai-tinh-5154525.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://genk.vn/sap-sang-2027-roi-moi-tham-5-mon-do-trong-nha-khong-can-mua-dat-cu-gia-binh-dan-ma-chot-don-tien-du-de-lam-viec-khac-165261209142725047.chn"
+            "href": "entrance://webview/https://vnexpress.net/vo-muon-toi-nghi-choi-voi-nguoi-ban-than-ly-hon-ngoai-tinh-5154525.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/sap-sang-2027-roi-moi-tham-5-mon-do-trong-nha-khong-can-mua-dat-cu-gia-binh-dan-ma-chot-don-tien-du-de-lam-viec-khac-165261209142725047.chn"
+            "data": "entrance://webview/https://vnexpress.net/vo-muon-toi-nghi-choi-voi-nguoi-ban-than-ly-hon-ngoai-tinh-5154525.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Sắp sang 2027 rồi mới thấm: 5 món đồ trong nhà không cần mua đắt, cứ giá bình dân mà chốt đơn, tiền dư để làm việc khác",
-          "text": "Đây là những món gia dụng không nhất thiết phải đầu tư quá nhiều tiền, bởi các sản phẩm ở phân khúc bình dân vẫn có thể đáp ứng tốt nhu cầu sử dụng hằng ngày.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Vợ muốn tôi nghỉ chơi với người bạn thân ly hôn, ngoại tình",
+          "text": "Quan điểm của tôi là bạn sai với vợ con bạn, tôi không bênh vực nhưng cũng không vì thế phủ nhận tình nghĩa hơn 20 năm giữa hai đứa.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1368,8 +1368,8 @@
     },
     {
       "id": "news_item_23",
-      "name": "Vị vua nào sáng lập triều Lý?",
-      "label": "VnExpress • Thời Sự",
+      "name": "Chuyên gia FPT dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận",
+      "label": "VnExpress • Công Nghệ",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1395,31 +1395,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/vi-vua-nao-sang-lap-trieu-ly-5153182.html"
+            "href": "entrance://webview/https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/vi-vua-nao-sang-lap-trieu-ly-5153182.html"
+            "data": "entrance://webview/https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/vi-vua-nao-sang-lap-trieu-ly-5153182.html"
+            "href": "entrance://webview/https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/vi-vua-nao-sang-lap-trieu-ly-5153182.html"
+            "data": "entrance://webview/https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Vị vua nào sáng lập triều Lý?",
-          "text": "Năm 1009, một cuộc chuyển giao quyền lực đã đưa triều đại mới lên nắm quyền. Vị vua sáng lập nhà Lý là ai?\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Chuyên gia FPT dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận",
+          "text": "Microsoft phát hành bản vá cho ba lỗ hổng bảo mật trên Microsoft Office và ASP.NET Core, ghi nhận đóng góp phát hiện của FPT Smart Cloud, tập đoàn FPT, ngày 8/12.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1430,88 +1430,26 @@
     },
     {
       "id": "news_item_24",
-      "name": "Siêu máy tính đầu tiên đạt tốc độ 757.000 tỷ kết nối mỗi giây",
-      "label": "VnExpress • Công Nghệ",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_24.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_24.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_24.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_24.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/sieu-may-tinh-dau-tien-dat-toc-do-757-000-ty-ket-noi-moi-giay-5154175.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/sieu-may-tinh-dau-tien-dat-toc-do-757-000-ty-ket-noi-moi-giay-5154175.html"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/sieu-may-tinh-dau-tien-dat-toc-do-757-000-ty-ket-noi-moi-giay-5154175.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/sieu-may-tinh-dau-tien-dat-toc-do-757-000-ty-ket-noi-moi-giay-5154175.html"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Siêu máy tính đầu tiên đạt tốc độ 757.000 tỷ kết nối mỗi giây",
-          "text": "Frontier trở thành siêu máy tính exascale đầu tiên phá kỷ lục điện toán khi xử lý hơn 757.000 tỷ kết nối dữ liệu/giây, gấp đôi kỷ lục trước đó.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_25",
       "name": "Anh lần đầu cấm khu vực công trả tiền chuộc cho tin tặc",
       "label": "Tuổi Trẻ • Nhịp Sống Số",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
           {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_25.png"
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_24.png"
           },
           {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_25.png"
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_24.png"
           }
         ]
       },
       "icon": {
         "links": [
           {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_25.png"
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_24.png"
           },
           {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_25.png"
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_24.png"
           }
         ]
       },
@@ -1543,7 +1481,69 @@
         {
           "type": "text",
           "name": "Anh lần đầu cấm khu vực công trả tiền chuộc cho tin tặc",
-          "text": "Lệnh cấm áp dụng với toàn bộ khu vực công và các đơn vị vận hành hạ tầng trọng yếu, nhằm chặn nguồn thu của tội phạm mạng.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "text": "Lệnh cấm áp dụng với toàn bộ khu vực công và các đơn vị vận hành hạ tầng trọng yếu, nhằm chặn nguồn thu của tội phạm mạng.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+        }
+      ],
+      "type": {
+        "service": "market_vn",
+        "id": "vnexpress",
+        "name": "Tin Tức"
+      }
+    },
+    {
+      "id": "news_item_25",
+      "name": "Lịch trực tiếp vòng 12 Giải hạng nhất: Becamex TP.HCM quyết đấu Hưng Yên",
+      "label": "Tuổi Trẻ • Thời Sự",
+      "price": "Bản Tin Mới",
+      "promotional_image": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_25.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_25.png"
+          }
+        ]
+      },
+      "icon": {
+        "links": [
+          {
+            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_25.png"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_25.png"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "type": "get",
+          "link": {
+            "href": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-vong-12-giai-hang-nhat-becamex-tphcm-quyet-dau-hung-yen-10026121015591723.htm"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-vong-12-giai-hang-nhat-becamex-tphcm-quyet-dau-hung-yen-10026121015591723.htm"
+          }
+        },
+        {
+          "type": "open",
+          "link": {
+            "href": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-vong-12-giai-hang-nhat-becamex-tphcm-quyet-dau-hung-yen-10026121015591723.htm"
+          },
+          "intent": {
+            "action": "android.intent.action.VIEW",
+            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
+            "data": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-vong-12-giai-hang-nhat-becamex-tphcm-quyet-dau-hung-yen-10026121015591723.htm"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "type": "text",
+          "name": "Lịch trực tiếp vòng 12 Giải hạng nhất: Becamex TP.HCM quyết đấu Hưng Yên",
+          "text": "Lúc 18h ngày 13-12, Becamex TP.HCM tiếp Hưng Yên trên sân Bình Dương ở vòng 12 Giải hạng nhất 2026-2027.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1554,8 +1554,8 @@
     },
     {
       "id": "news_item_26",
-      "name": "Tin tức thế giới 10-12: Fed tăng lãi suất, Tổng thống Trump chỉ trích gắt; Trực thăng chở Tổng thống Colombia bị tấn công",
-      "label": "Tuổi Trẻ • Thời Sự",
+      "name": "VietinBank đạt top 10 doanh nghiệp tài chính có báo cáo thường niên tốt nhất",
+      "label": "VnExpress • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1581,31 +1581,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/tin-tuc-the-gioi-10-12-fed-tang-lai-suat-tong-thong-trump-chi-trich-gat-truc-thang-cho-tong-thong-colombia-bi-tan-cong-100261210052959842.htm"
+            "href": "entrance://webview/https://vnexpress.net/vietinbank-dat-top-10-doanh-nghiep-tai-chinh-co-bao-cao-thuong-nien-tot-nhat-5154540.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/tin-tuc-the-gioi-10-12-fed-tang-lai-suat-tong-thong-trump-chi-trich-gat-truc-thang-cho-tong-thong-colombia-bi-tan-cong-100261210052959842.htm"
+            "data": "entrance://webview/https://vnexpress.net/vietinbank-dat-top-10-doanh-nghiep-tai-chinh-co-bao-cao-thuong-nien-tot-nhat-5154540.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/tin-tuc-the-gioi-10-12-fed-tang-lai-suat-tong-thong-trump-chi-trich-gat-truc-thang-cho-tong-thong-colombia-bi-tan-cong-100261210052959842.htm"
+            "href": "entrance://webview/https://vnexpress.net/vietinbank-dat-top-10-doanh-nghiep-tai-chinh-co-bao-cao-thuong-nien-tot-nhat-5154540.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/tin-tuc-the-gioi-10-12-fed-tang-lai-suat-tong-thong-trump-chi-trich-gat-truc-thang-cho-tong-thong-colombia-bi-tan-cong-100261210052959842.htm"
+            "data": "entrance://webview/https://vnexpress.net/vietinbank-dat-top-10-doanh-nghiep-tai-chinh-co-bao-cao-thuong-nien-tot-nhat-5154540.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Tin tức thế giới 10-12: Fed tăng lãi suất, Tổng thống Trump chỉ trích gắt; Trực thăng chở Tổng thống Colombia bị tấn công",
-          "text": "Ngoại trưởng Mỹ nói Tổng thống Zelensky “không biết ơn”; Trung Quốc xử tử cựu quan chức Nam Kinh tham nhũng 330 triệu USD.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "VietinBank đạt top 10 doanh nghiệp tài chính có báo cáo thường niên tốt nhất",
+          "text": "VietinBank lọt top 10 doanh nghiệp có báo cáo thường niên tốt nhất nhóm ngành tài chính, quản trị công ty tốt nhất nhóm vốn hóa lớn tại Cuộc bình chọn Doanh nghiệp niêm yết 2026.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1616,8 +1616,8 @@
     },
     {
       "id": "news_item_27",
-      "name": "Hỏi đi hỏi lại một câu về KFC, người dùng khiến Google Gemini nổi điên, đe dọa trả đũa",
-      "label": "GenK • Công Nghệ & AI",
+      "name": "Điều kiện để khóa Bitcoin có thể bị bẻ trong 21 giây",
+      "label": "VnExpress • Công Nghệ",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1643,31 +1643,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://genk.vn/hoi-di-hoi-lai-mot-cau-ve-kfc-nguoi-dung-khien-google-gemini-noi-dien-de-doa-tra-dua-165261209160013706.chn"
+            "href": "entrance://webview/https://vnexpress.net/dieu-kien-de-khoa-bitcoin-co-the-bi-be-trong-21-giay-5154748.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/hoi-di-hoi-lai-mot-cau-ve-kfc-nguoi-dung-khien-google-gemini-noi-dien-de-doa-tra-dua-165261209160013706.chn"
+            "data": "entrance://webview/https://vnexpress.net/dieu-kien-de-khoa-bitcoin-co-the-bi-be-trong-21-giay-5154748.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://genk.vn/hoi-di-hoi-lai-mot-cau-ve-kfc-nguoi-dung-khien-google-gemini-noi-dien-de-doa-tra-dua-165261209160013706.chn"
+            "href": "entrance://webview/https://vnexpress.net/dieu-kien-de-khoa-bitcoin-co-the-bi-be-trong-21-giay-5154748.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/hoi-di-hoi-lai-mot-cau-ve-kfc-nguoi-dung-khien-google-gemini-noi-dien-de-doa-tra-dua-165261209160013706.chn"
+            "data": "entrance://webview/https://vnexpress.net/dieu-kien-de-khoa-bitcoin-co-the-bi-be-trong-21-giay-5154748.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Hỏi đi hỏi lại một câu về KFC, người dùng khiến Google Gemini nổi điên, đe dọa trả đũa",
-          "text": "Tuy nhiên, rất nhiều người đã thử lặp lại đoạn hội thoại này mà không thấy Google Gemini phản ứng tương tự như câu chuyện của anh chàng này.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Điều kiện để khóa Bitcoin có thể bị bẻ trong 21 giây",
+          "text": "Thông qua mô phỏng, các nhà nghiên cứu ước tính mạng lưới 13 máy tính lượng tử tương lai có thể bẻ khóa Bitcoin trong 21 giây.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1678,8 +1678,8 @@
     },
     {
       "id": "news_item_28",
-      "name": "Huy Forum diện phong cách thập niên 1970 tại triển lãm Jean Paul Gaultier",
-      "label": "VnExpress • Thời Sự",
+      "name": "Tin tức thế giới 11-12: Tân thủ tướng Israel công bố nội các; Nvidia cam kết thay đổi cách bán chip",
+      "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1705,31 +1705,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/huy-forum-dien-phong-cach-thap-nien-1970-tai-trien-lam-jean-paul-gaultier-5153983.html"
+            "href": "entrance://webview/https://tuoitre.vn/tin-tuc-the-gioi-11-12-tan-thu-tuong-israel-cong-bo-noi-cac-nvidia-cam-ket-thay-doi-cach-ban-chip-100261211061529148.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/huy-forum-dien-phong-cach-thap-nien-1970-tai-trien-lam-jean-paul-gaultier-5153983.html"
+            "data": "entrance://webview/https://tuoitre.vn/tin-tuc-the-gioi-11-12-tan-thu-tuong-israel-cong-bo-noi-cac-nvidia-cam-ket-thay-doi-cach-ban-chip-100261211061529148.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/huy-forum-dien-phong-cach-thap-nien-1970-tai-trien-lam-jean-paul-gaultier-5153983.html"
+            "href": "entrance://webview/https://tuoitre.vn/tin-tuc-the-gioi-11-12-tan-thu-tuong-israel-cong-bo-noi-cac-nvidia-cam-ket-thay-doi-cach-ban-chip-100261211061529148.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/huy-forum-dien-phong-cach-thap-nien-1970-tai-trien-lam-jean-paul-gaultier-5153983.html"
+            "data": "entrance://webview/https://tuoitre.vn/tin-tuc-the-gioi-11-12-tan-thu-tuong-israel-cong-bo-noi-cac-nvidia-cam-ket-thay-doi-cach-ban-chip-100261211061529148.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Huy Forum diện phong cách thập niên 1970 tại triển lãm Jean Paul Gaultier",
-          "text": "Huy Forum dự triển lãm nghệ thuật đa giác quan của Jean Paul Gaultier tại Bangkok với jacket đính pha lê tấm bắt sáng, quần ống rộng đậm phong cách thập niên 1970.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Tin tức thế giới 11-12: Tân thủ tướng Israel công bố nội các; Nvidia cam kết thay đổi cách bán chip",
+          "text": "Bộ Tư lệnh Không gian mạng Mỹ bị tấn công mạng từ đối thủ nước ngoài; Thống đốc Ngân hàng Quốc gia Ukraine từ chức.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1740,8 +1740,8 @@
     },
     {
       "id": "news_item_29",
-      "name": "Huawei Watch D3 - smartwatch hỗ trợ theo dõi tim mạch",
-      "label": "VnExpress • Công Nghệ",
+      "name": "Thoát uốn ván, người đàn ông nằm liệt",
+      "label": "VnExpress • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1767,31 +1767,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/huawei-watch-d3-smartwatch-ho-tro-theo-doi-tim-mach-5153932.html"
+            "href": "entrance://webview/https://vnexpress.net/thoat-uon-van-nguoi-dan-ong-nam-liet-5154536.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/huawei-watch-d3-smartwatch-ho-tro-theo-doi-tim-mach-5153932.html"
+            "data": "entrance://webview/https://vnexpress.net/thoat-uon-van-nguoi-dan-ong-nam-liet-5154536.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://vnexpress.net/huawei-watch-d3-smartwatch-ho-tro-theo-doi-tim-mach-5153932.html"
+            "href": "entrance://webview/https://vnexpress.net/thoat-uon-van-nguoi-dan-ong-nam-liet-5154536.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/huawei-watch-d3-smartwatch-ho-tro-theo-doi-tim-mach-5153932.html"
+            "data": "entrance://webview/https://vnexpress.net/thoat-uon-van-nguoi-dan-ong-nam-liet-5154536.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Huawei Watch D3 - smartwatch hỗ trợ theo dõi tim mạch",
-          "text": "Watch D3, thế hệ thứ ba của smartwatch chuyên đo huyết áp bằng túi khí của Huawei, cải tiến với thiết kế mỏng, đo sức khỏe dễ dàng, hiệu quả hơn thế hệ trước.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Thoát uốn ván, người đàn ông nằm liệt",
+          "text": "Ông Vinh, 68 tuổi, là tài xế xe ôm, xuất viện sau hơn một tháng điều trị uốn ván, vẫn còn liệt tay và chân phải, cần người giúp khi ăn uống, sinh hoạt.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1802,8 +1802,8 @@
     },
     {
       "id": "news_item_30",
-      "name": "Cách tạo video quảng cáo sản phẩm, dịch vụ bằng AI của Google",
-      "label": "Tuổi Trẻ • Nhịp Sống Số",
+      "name": "Diễn giả quốc tế sẽ chia sẻ kinh nghiệm tạo 'kỳ lân' tại Techfest 2026",
+      "label": "VnExpress • Công Nghệ",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1829,31 +1829,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
+            "href": "entrance://webview/https://vnexpress.net/dien-gia-quoc-te-se-chia-se-kinh-nghiem-tao-ky-lan-tai-techfest-2026-5154131.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
+            "data": "entrance://webview/https://vnexpress.net/dien-gia-quoc-te-se-chia-se-kinh-nghiem-tao-ky-lan-tai-techfest-2026-5154131.html"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
+            "href": "entrance://webview/https://vnexpress.net/dien-gia-quoc-te-se-chia-se-kinh-nghiem-tao-ky-lan-tai-techfest-2026-5154131.html"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
+            "data": "entrance://webview/https://vnexpress.net/dien-gia-quoc-te-se-chia-se-kinh-nghiem-tao-ky-lan-tai-techfest-2026-5154131.html"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Cách tạo video quảng cáo sản phẩm, dịch vụ bằng AI của Google",
-          "text": "Từ ảnh sản phẩm có sẵn, người làm marketing có thể dùng Google Flow - công cụ AI của Google - để tạo từng cảnh ngắn, dựng thử nhiều cách mở đầu và ghép thành video quảng cáo.\n\nNguồn: Tuổi Trẻ (Nhịp Sống Số)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Diễn giả quốc tế sẽ chia sẻ kinh nghiệm tạo 'kỳ lân' tại Techfest 2026",
+          "text": "Techfest 2026 dự kiến quy tụ các nhà sáng lập doanh nghiệp tỷ USD, lãnh đạo startup công nghệ và nhà khoa học có kinh nghiệm thương mại hóa nghiên cứu, cùng thảo luận về hệ sinh thái khởi nghiệp.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1864,7 +1864,7 @@
     },
     {
       "id": "news_item_31",
-      "name": "Báo Tuổi Trẻ đóng góp 25% giá trị truyền thông của Đại hội Thể thao toàn quốc 2026",
+      "name": "Lịch thi đấu chung kết bóng chuyền Đại hội Thể thao toàn quốc 2026",
       "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
@@ -1891,31 +1891,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/bao-tuoi-tre-dong-gop-25-gia-tri-truyen-thong-cua-dai-hoi-the-thao-toan-quoc-2026-10026120920571778.htm"
+            "href": "entrance://webview/https://tuoitre.vn/lich-thi-dau-chung-ket-bong-chuyen-dai-hoi-the-thao-toan-quoc-2026-100261210204203229.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/bao-tuoi-tre-dong-gop-25-gia-tri-truyen-thong-cua-dai-hoi-the-thao-toan-quoc-2026-10026120920571778.htm"
+            "data": "entrance://webview/https://tuoitre.vn/lich-thi-dau-chung-ket-bong-chuyen-dai-hoi-the-thao-toan-quoc-2026-100261210204203229.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://tuoitre.vn/bao-tuoi-tre-dong-gop-25-gia-tri-truyen-thong-cua-dai-hoi-the-thao-toan-quoc-2026-10026120920571778.htm"
+            "href": "entrance://webview/https://tuoitre.vn/lich-thi-dau-chung-ket-bong-chuyen-dai-hoi-the-thao-toan-quoc-2026-100261210204203229.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/bao-tuoi-tre-dong-gop-25-gia-tri-truyen-thong-cua-dai-hoi-the-thao-toan-quoc-2026-10026120920571778.htm"
+            "data": "entrance://webview/https://tuoitre.vn/lich-thi-dau-chung-ket-bong-chuyen-dai-hoi-the-thao-toan-quoc-2026-100261210204203229.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Báo Tuổi Trẻ đóng góp 25% giá trị truyền thông của Đại hội Thể thao toàn quốc 2026",
-          "text": "Đại hội Thể thao toàn quốc lần thứ X - 2026 tạo ra giá trị truyền thông quy đổi hơn 1 triệu USD. Trong đó, riêng báo Tuổi Trẻ đóng góp khoảng 25%, theo báo cáo đánh giá sơ bộ của ban tổ chức tính đến ngày 7-12.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Lịch thi đấu chung kết bóng chuyền Đại hội Thể thao toàn quốc 2026",
+          "text": "Ngày 11-12, môn bóng chuyền Đại hội Thể thao toàn quốc sẽ đi đến hồi kết với 2 trận chung kết cực kỳ đáng xem.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:24 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
@@ -1926,8 +1926,8 @@
     },
     {
       "id": "news_item_32",
-      "name": "Trên tay Razer Wolverine V4 Pro: Analog điện dung lần đầu xuất hiện, không dây cũng đạt 8.000 Hz",
-      "label": "GenK • Công Nghệ & AI",
+      "name": "Lịch trực tiếp vòng 11 V-League: Nóng ở Hàng Đẫy",
+      "label": "Tuổi Trẻ • Thời Sự",
       "price": "Bản Tin Mới",
       "promotional_image": {
         "links": [
@@ -1953,775 +1953,31 @@
         {
           "type": "get",
           "link": {
-            "href": "entrance://webview/https://genk.vn/tren-tay-razer-wolverine-v4-pro-analog-dien-dung-lan-dau-xuat-hien-khong-day-cung-dat-8000-hz-165261209164506733.chn"
+            "href": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-vong-11-v-league-nong-o-hang-day-100261210131240272.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/tren-tay-razer-wolverine-v4-pro-analog-dien-dung-lan-dau-xuat-hien-khong-day-cung-dat-8000-hz-165261209164506733.chn"
+            "data": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-vong-11-v-league-nong-o-hang-day-100261210131240272.htm"
           }
         },
         {
           "type": "open",
           "link": {
-            "href": "entrance://webview/https://genk.vn/tren-tay-razer-wolverine-v4-pro-analog-dien-dung-lan-dau-xuat-hien-khong-day-cung-dat-8000-hz-165261209164506733.chn"
+            "href": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-vong-11-v-league-nong-o-hang-day-100261210131240272.htm"
           },
           "intent": {
             "action": "android.intent.action.VIEW",
             "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/tren-tay-razer-wolverine-v4-pro-analog-dien-dung-lan-dau-xuat-hien-khong-day-cung-dat-8000-hz-165261209164506733.chn"
+            "data": "entrance://webview/https://tuoitre.vn/lich-truc-tiep-vong-11-v-league-nong-o-hang-day-100261210131240272.htm"
           }
         }
       ],
       "cards": [
         {
           "type": "text",
-          "name": "Trên tay Razer Wolverine V4 Pro: Analog điện dung lần đầu xuất hiện, không dây cũng đạt 8.000 Hz",
-          "text": "Nhìn qua vẫn là bố cục Xbox quen thuộc, nhưng Razer Wolverine V4 Pro giấu nâng cấp đáng chú ý nhất ngay dưới hai cần analog. Công nghệ mới này mang lại điều gì cho một chiếc tay cầm giá gần 7 triệu đồng?\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_33",
-      "name": "Video hướng dẫn cách 'đối phó kẻ cầm dao' gây sốt trở lại sau 8 năm",
-      "label": "VnExpress • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_33.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_33.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_33.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_33.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/video-huong-dan-cach-doi-pho-ke-cam-dao-gay-sot-tro-lai-sau-8-nam-5153789.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/video-huong-dan-cach-doi-pho-ke-cam-dao-gay-sot-tro-lai-sau-8-nam-5153789.html"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/video-huong-dan-cach-doi-pho-ke-cam-dao-gay-sot-tro-lai-sau-8-nam-5153789.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/video-huong-dan-cach-doi-pho-ke-cam-dao-gay-sot-tro-lai-sau-8-nam-5153789.html"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Video hướng dẫn cách 'đối phó kẻ cầm dao' gây sốt trở lại sau 8 năm",
-          "text": "Video hướng dẫn cách thoát thân khi bị tấn công bằng dao của cảnh sát tỉnh Vân Nam được chia sẻ khắp mạng xã hội, thu hút hàng chục triệu lượt xem.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_34",
-      "name": "Vệ tinh Mỹ chụp bên trong máy bay vũ trụ tuyệt mật Trung Quốc",
-      "label": "VnExpress • Công Nghệ",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_34.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_34.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_34.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_34.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/ve-tinh-my-chup-ben-trong-may-bay-vu-tru-tuyet-mat-trung-quoc-5154146.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/ve-tinh-my-chup-ben-trong-may-bay-vu-tru-tuyet-mat-trung-quoc-5154146.html"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/ve-tinh-my-chup-ben-trong-may-bay-vu-tru-tuyet-mat-trung-quoc-5154146.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/ve-tinh-my-chup-ben-trong-may-bay-vu-tru-tuyet-mat-trung-quoc-5154146.html"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Vệ tinh Mỹ chụp bên trong máy bay vũ trụ tuyệt mật Trung Quốc",
-          "text": "Bộ đôi vệ tinh của công ty Vantor chụp ảnh khoang hàng và cụm pin mặt trời trên máy bay vũ trụ Thần Long đang hoạt động trên quỹ đạo Trái Đất.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_35",
-      "name": "Bảng xếp hạng huy chương Đại hội Thể thao toàn quốc ngày 9-12: TP.HCM vượt mốc 500 chiếc",
-      "label": "Tuổi Trẻ • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_35.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_35.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_35.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_35.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/bang-xep-hang-huy-chuong-dai-hoi-the-thao-toan-quoc-ngay-9-12-tphcm-vuot-moc-500-chiec-100261209194904612.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/bang-xep-hang-huy-chuong-dai-hoi-the-thao-toan-quoc-ngay-9-12-tphcm-vuot-moc-500-chiec-100261209194904612.htm"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/bang-xep-hang-huy-chuong-dai-hoi-the-thao-toan-quoc-ngay-9-12-tphcm-vuot-moc-500-chiec-100261209194904612.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/bang-xep-hang-huy-chuong-dai-hoi-the-thao-toan-quoc-ngay-9-12-tphcm-vuot-moc-500-chiec-100261209194904612.htm"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Bảng xếp hạng huy chương Đại hội Thể thao toàn quốc ngày 9-12: TP.HCM vượt mốc 500 chiếc",
-          "text": "Tính đến 19h30 ngày 9-12, đoàn TP.HCM đã giành tổng cộng 532 huy chương tại Đại hội Thể thao toàn quốc 2026. Đoàn chủ nhà cũng tiến gần mốc 200 huy chương vàng (HCV).\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_36",
-      "name": "\"Ổ khóa\" của internet sắp bị thay",
-      "label": "GenK • Công Nghệ & AI",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_36.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_36.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_36.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_36.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/o-khoa-cua-internet-sap-bi-thay-165261209150127348.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/o-khoa-cua-internet-sap-bi-thay-165261209150127348.chn"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/o-khoa-cua-internet-sap-bi-thay-165261209150127348.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/o-khoa-cua-internet-sap-bi-thay-165261209150127348.chn"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "\"Ổ khóa\" của internet sắp bị thay",
-          "text": "NSA giục chuyển sang mật mã mới ngay, Google đặt hạn chót cho Chrome, Anthropic và OpenAI xác nhận đã tìm ra điểm yếu. Nhưng không ai nói thuật toán nào có vấn đề.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_37",
-      "name": "Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'",
-      "label": "VnExpress • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_37.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_37.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_37.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_37.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/y-tuong-doi-ten-bo-quoc-phong-my-thanh-bo-chien-tranh-chet-yeu-5154064.html"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Ý tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'",
-          "text": "Kế hoạch đổi tên Bộ Quốc phòng thành Bộ Chiến tranh \"chết yểu\" khi không được quốc hội Mỹ đưa vào phiên bản cuối cùng của dự luật ngân sách quốc phòng.\n\nNguồn: VnExpress (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_38",
-      "name": "Mô hình giúp robot hình người ném bóng rổ chính xác 100%",
-      "label": "VnExpress • Công Nghệ",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_38.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_38.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_38.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_38.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Mô hình giúp robot hình người ném bóng rổ chính xác 100%",
-          "text": "AnyShot cho phép robot hình người ném bóng rổ với độ chính xác 100% trong 50 cú ném liên tiếp từ vị trí khác nhau trên sân.\n\nNguồn: VnExpress (Công Nghệ)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_39",
-      "name": "Lịch thi đấu bóng chuyền Đại hội Thể thao toàn quốc 10-12: Nữ Hà Nội tái đấu Tây Ninh",
-      "label": "Tuổi Trẻ • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_39.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_39.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_39.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_39.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/lich-thi-dau-bong-chuyen-dai-hoi-the-thao-toan-quoc-10-12-nu-ha-noi-tai-dau-tay-ninh-100261209222702333.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/lich-thi-dau-bong-chuyen-dai-hoi-the-thao-toan-quoc-10-12-nu-ha-noi-tai-dau-tay-ninh-100261209222702333.htm"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/lich-thi-dau-bong-chuyen-dai-hoi-the-thao-toan-quoc-10-12-nu-ha-noi-tai-dau-tay-ninh-100261209222702333.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/lich-thi-dau-bong-chuyen-dai-hoi-the-thao-toan-quoc-10-12-nu-ha-noi-tai-dau-tay-ninh-100261209222702333.htm"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Lịch thi đấu bóng chuyền Đại hội Thể thao toàn quốc 10-12: Nữ Hà Nội tái đấu Tây Ninh",
-          "text": "Hai trận bán kết môn bóng chuyền Đại hội Thể thao toàn quốc 2026 ngày 10-12 sẽ xác định những đối thủ của Quân Đội trong các trận tranh huy chương vàng ở cả nội dung nam lẫn nữ.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_40",
-      "name": "iPhone Duo giá 65 triệu và lời hứa \"đổi máy mới\" đã biến mất",
-      "label": "GenK • Công Nghệ & AI",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_40.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_40.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_40.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_40.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/iphone-duo-gia-65-trieu-va-loi-hua-doi-may-moi-da-bien-mat-165261209150148274.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/iphone-duo-gia-65-trieu-va-loi-hua-doi-may-moi-da-bien-mat-165261209150148274.chn"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/iphone-duo-gia-65-trieu-va-loi-hua-doi-may-moi-da-bien-mat-165261209150148274.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/iphone-duo-gia-65-trieu-va-loi-hua-doi-may-moi-da-bien-mat-165261209150148274.chn"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "iPhone Duo giá 65 triệu và lời hứa \"đổi máy mới\" đã biến mất",
-          "text": "Apple được cho là đã bảo kỹ thuật viên sửa trước khi đổi iPhone Duo nứt màn hình trong. Cách sửa thực chất là làm mới cả màn hình, bản lề và hai pin.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_41",
-      "name": "Thời tiết hôm nay 10-12: Miền Nam nóng oi bức dù đang tháng 12",
-      "label": "Tuổi Trẻ • Thời Sự",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_41.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_41.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_41.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_41.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/thoi-tiet-hom-nay-10-12-mien-nam-nong-oi-buc-du-dang-thang-12-100261209170337798.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/thoi-tiet-hom-nay-10-12-mien-nam-nong-oi-buc-du-dang-thang-12-100261209170337798.htm"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://tuoitre.vn/thoi-tiet-hom-nay-10-12-mien-nam-nong-oi-buc-du-dang-thang-12-100261209170337798.htm"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://tuoitre.vn/thoi-tiet-hom-nay-10-12-mien-nam-nong-oi-buc-du-dang-thang-12-100261209170337798.htm"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Thời tiết hôm nay 10-12: Miền Nam nóng oi bức dù đang tháng 12",
-          "text": "Hôm nay 10-12, các tỉnh Bắc Bộ đón không khí lạnh, nhiệt độ giảm mạnh, trong khi đó thời tiết Nam Bộ vẫn nóng oi bức dù đang tháng 12.\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_42",
-      "name": "Bí ẩn cây cầu khổng lồ giữa rừng Brazil và tuyến cao tốc không bao giờ tới",
-      "label": "GenK • Công Nghệ & AI",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_42.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_42.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_42.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_42.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/bi-an-cay-cau-khong-lo-giua-rung-brazil-va-tuyen-cao-toc-khong-bao-gio-toi-165261209093304669.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/bi-an-cay-cau-khong-lo-giua-rung-brazil-va-tuyen-cao-toc-khong-bao-gio-toi-165261209093304669.chn"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/bi-an-cay-cau-khong-lo-giua-rung-brazil-va-tuyen-cao-toc-khong-bao-gio-toi-165261209093304669.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/bi-an-cay-cau-khong-lo-giua-rung-brazil-va-tuyen-cao-toc-khong-bao-gio-toi-165261209093304669.chn"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Bí ẩn cây cầu khổng lồ giữa rừng Brazil và tuyến cao tốc không bao giờ tới",
-          "text": "Một cây cầu bê tông dài nằm lơ lửng giữa rừng nhiệt đới Brazil suốt nhiều thập kỷ. Trớ trêu thay, con đường mà nó được xây dựng để phục vụ cuối cùng lại đi theo một hướng hoàn toàn khác.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_43",
-      "name": "Một cửa hàng cố định iPhone Duo không cho khách gập, vì đâu tới nỗi?",
-      "label": "GenK • Công Nghệ & AI",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_43.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_43.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_43.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_43.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/mot-cua-hang-co-dinh-iphone-duo-khong-cho-khach-gap-vi-dau-toi-noi-165261209145649917.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/mot-cua-hang-co-dinh-iphone-duo-khong-cho-khach-gap-vi-dau-toi-noi-165261209145649917.chn"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/mot-cua-hang-co-dinh-iphone-duo-khong-cho-khach-gap-vi-dau-toi-noi-165261209145649917.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/mot-cua-hang-co-dinh-iphone-duo-khong-cho-khach-gap-vi-dau-toi-noi-165261209145649917.chn"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Một cửa hàng cố định iPhone Duo không cho khách gập, vì đâu tới nỗi?",
-          "text": "Chiếc iPhone Duo bị cố định chặt trên bệ trưng bày, khách không thể gập thử, khiến nhiều người đặt câu hỏi cửa hàng đang sợ điều gì. Câu chuyện bắt nguồn từ một siêu thị ở Đài Loan, và lời giải thích có thể đơn giản hơn nhiều so với lỗi nứt màn hình.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
-        }
-      ],
-      "type": {
-        "service": "market_vn",
-        "id": "vnexpress",
-        "name": "Tin Tức"
-      }
-    },
-    {
-      "id": "news_item_44",
-      "name": "Rẻ hơn giá lên kệ gần 15 triệu đồng, đây là chiếc iPhone cũ mua lời nhất cuối năm 2026",
-      "label": "GenK • Công Nghệ & AI",
-      "price": "Bản Tin Mới",
-      "promotional_image": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_44.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_44.png"
-          }
-        ]
-      },
-      "icon": {
-        "links": [
-          {
-            "href": "https://cdn.jsdelivr.net/gh/buitranhoangtam/xperia-feed@main/whatsnew/images/news_44.png"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/buitranhoangtam/xperia-feed/main/whatsnew/images/news_44.png"
-          }
-        ]
-      },
-      "actions": [
-        {
-          "type": "get",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/re-hon-gia-len-ke-gan-15-trieu-dong-day-la-chiec-iphone-cu-mua-loi-nhat-cuoi-nam-2026-165261209142518868.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/re-hon-gia-len-ke-gan-15-trieu-dong-day-la-chiec-iphone-cu-mua-loi-nhat-cuoi-nam-2026-165261209142518868.chn"
-          }
-        },
-        {
-          "type": "open",
-          "link": {
-            "href": "entrance://webview/https://genk.vn/re-hon-gia-len-ke-gan-15-trieu-dong-day-la-chiec-iphone-cu-mua-loi-nhat-cuoi-nam-2026-165261209142518868.chn"
-          },
-          "intent": {
-            "action": "android.intent.action.VIEW",
-            "target-class": "com.sonymobile.entrance.news.XperiaNewsReaderActivity",
-            "data": "entrance://webview/https://genk.vn/re-hon-gia-len-ke-gan-15-trieu-dong-day-la-chiec-iphone-cu-mua-loi-nhat-cuoi-nam-2026-165261209142518868.chn"
-          }
-        }
-      ],
-      "cards": [
-        {
-          "type": "text",
-          "name": "Rẻ hơn giá lên kệ gần 15 triệu đồng, đây là chiếc iPhone cũ mua lời nhất cuối năm 2026",
-          "text": "Năm 2023, iPhone 15 Pro bản 128GB lên kệ với giá 28,99 triệu đồng, nay máy cũ chỉ còn khoảng 14,2-15,5 triệu đồng. Ở mức này, đây là mẫu iPhone Pro rẻ nhất trên thị trường máy cũ vẫn có màn hình 120Hz, camera tele 3x và dùng được Apple Intelligence.\n\nNguồn: GenK (Công Nghệ & AI)\nCập nhật lúc: 06:56 - 10/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
+          "name": "Lịch trực tiếp vòng 11 V-League: Nóng ở Hàng Đẫy",
+          "text": "Tâm điểm của vòng 11 V-League 2026-2027 là hai trận đấu trên sân Hàng Đẫy. CLB Hà Nội gặp Thể Công - Viettel (19h15 ngày 11-12), Công An Hà Nội tiếp Hoàng Anh Gia Lai (19h15 ngày 13-12).\n\nNguồn: Tuổi Trẻ (Thời Sự)\nCập nhật lúc: 09:25 - 11/12/2026\n\nBấm nút OPEN để đọc trực tiếp bài viết trên trình đọc Sony News Suite."
         }
       ],
       "type": {
